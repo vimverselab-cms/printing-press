@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "name": "Kalikagoj Press",
+  "siteUrl": "",
+  "contentDir": "content",
+  "blocksDir": "src/blocks"
+}

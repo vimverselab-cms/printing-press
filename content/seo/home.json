@@ -1,0 +1,40 @@
+{
+  "title": "Kalikagoj Press — printing in Dhaka with an instant price",
+  "description": "Printing press in Fakirapool, Dhaka. Business cards, leaflets, banners, stickers, bill books and boxes, with an instant price breakdown and quotes on WhatsApp.",
+  "canonical": null,
+  "robots": {
+    "index": true,
+    "follow": true
+  },
+  "image": "https://images.pexels.com/photos/6621013/pexels-photo-6621013.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+  "imageAlt": null,
+  "og": {
+    "title": "Kalikagoj Press — printing in Dhaka with an instant price",
+    "description": "Printing press in Fakirapool, Dhaka. Business cards, leaflets, banners, stickers, bill books and boxes, with an instant price breakdown and quotes on WhatsApp.",
+    "type": "website"
+  },
+  "twitter": {
+    "card": "summary_large_image",
+    "title": null,
+    "description": null
+  },
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Kalikagoj Press",
+    "description": "Printing press in Fakirapool, Dhaka. Business cards, leaflets, banners, stickers, bill books and boxes, with an instant price breakdown and quotes on WhatsApp.",
+    "telephone": "+8801817807594",
+    "openingHours": "Mo-Th,Sa-Su 09:00-20:00",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "42 Fakirapool Lane, Motijheel",
+      "addressLocality": "Dhaka",
+      "postalCode": "1000",
+      "addressCountry": "BD"
+    }
+  },
+  "head": [
+    "<link rel=\"icon\" href=\"/assets/img/favicon.svg\">",
+    "<meta name=\"theme-color\" content=\"#FAFAF8\">"
+  ]
+}

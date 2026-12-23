@@ -1,0 +1,349 @@
+{
+  "link1": {
+    "text": "Skip to content",
+    "href": "#main",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text1": "Kalikagoj Press",
+  "link2": {
+    "text": "Products",
+    "href": "/#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link3": {
+    "text": "Quote",
+    "href": "/quote",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link4": {
+    "text": "Work",
+    "href": "/#work",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link5": {
+    "text": "Papers",
+    "href": "/#papers",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link6": {
+    "text": "Process",
+    "href": "/#process",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link7": {
+    "text": "Contact",
+    "href": "#contact",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text2": "0",
+  "link8": {
+    "text": "Get a quote",
+    "href": "/quote",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link9": {
+    "text": "Home",
+    "href": "/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link10": {
+    "text": "Products",
+    "href": "/#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text3": "Product",
+  "text4": "Quick quote",
+  "text5": "Size",
+  "text6": "Paper",
+  "text7": "Print",
+  "text8": "Finishing",
+  "text9": "Quantity",
+  "link11": {
+    "text": "Continue to full quote",
+    "href": "/quote",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text10": "Save quote",
+  "text11": "We could not find that product",
+  "text12": "The link may be old. Look through everything we print, or ask us.",
+  "link12": {
+    "text": "See all products",
+    "href": "/#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link13": {
+    "text": "Start a quote",
+    "href": "/quote",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text13": "Specs",
+  "text14": "Artwork guide",
+  "text15": "Finishing",
+  "text16": "Questions",
+  "text17": "Sizes",
+  "text18": "Name",
+  "text19": "Trimmed size",
+  "text20": "Price",
+  "text21": "Papers",
+  "text22": "Set up your file",
+  "text23": "Bleed",
+  "text24": "Add 3 mm on every side. Keep text 4 mm inside the trim line.",
+  "text25": "Colour",
+  "text26": "CMYK, not RGB. For solid black areas use 100% black with 40% cyan.",
+  "text27": "Resolution",
+  "text28": "300 dpi at full size",
+  "text29": "Fonts",
+  "text30": "Convert to outlines, above all for Bangla text.",
+  "text31": "File",
+  "text32": "PDF, AI, PSD, EPS, or a large JPG or PNG. One file for each side.",
+  "text33": "Have it ready?",
+  "text34": "Send the file on WhatsApp as a document, not as a photo. WhatsApp makes photos smaller, and the print would look soft.",
+  "text35": "Send artwork on WhatsApp",
+  "text36": "Finishes for this product",
+  "text37": "Rates are for the first size in the list. Larger sizes cost more.",
+  "text38": "Can I mix designs in one order?",
+  "text39": "Yes, but each design needs its own setup. Tell us how many of each and we adjust the price.",
+  "text40": "Will every piece have the same colour?",
+  "text41": "Very close. Small shifts between runs are normal in printing. Order everything at once if the match matters.",
+  "text42": "Can I see a sample first?",
+  "text43": "You can touch paper and finish samples at our press. A printed sample of your own design costs extra.",
+  "text44": "Often printed together",
+  "link14": {
+    "text": "Full quote",
+    "href": "/quote",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text45": "Have a file ready to print?",
+  "link15": {
+    "text": "Send your artwork on WhatsApp",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text46": "3 mm bleed",
+  "text47": "on every side",
+  "text48": "CMYK",
+  "text49": "not RGB",
+  "text50": "300 dpi",
+  "text51": "at full size",
+  "text52": "Outlined fonts",
+  "text53": "above all in Bangla",
+  "text54": "PDF",
+  "text55": "one file for each side",
+  "text56": "A small offset and digital press in Fakirapool. We print for shops, schools, offices and events across Bangladesh.",
+  "text57": "Products",
+  "link16": {
+    "text": "Business cards",
+    "href": "/product?id=business-cards",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link17": {
+    "text": "Leaflets",
+    "href": "/product?id=leaflets",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link18": {
+    "text": "Flex banners",
+    "href": "/product?id=banners",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link19": {
+    "text": "Stickers",
+    "href": "/product?id=stickers",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link20": {
+    "text": "Bill books",
+    "href": "/product?id=bill-books",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link21": {
+    "text": "Mailer boxes",
+    "href": "/product?id=mailer-boxes",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text58": "Press",
+  "link22": {
+    "text": "Get a quote",
+    "href": "/quote",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link23": {
+    "text": "Sample work",
+    "href": "/#work",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link24": {
+    "text": "Process",
+    "href": "/#process",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link25": {
+    "text": "What we promise",
+    "href": "/#why",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text59": "Help",
+  "link26": {
+    "text": "Questions",
+    "href": "/#faq",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link27": {
+    "text": "Paper stocks",
+    "href": "/#papers",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link28": {
+    "text": "Turnaround",
+    "href": "/policy#delivery",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link29": {
+    "text": "Reprint policy",
+    "href": "/policy#refund",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link30": {
+    "text": "Privacy",
+    "href": "/policy#privacy",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link31": {
+    "text": "Terms",
+    "href": "/policy#terms",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text60": "Contact",
+  "link32": {
+    "text": "Chat on WhatsApp",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text61": "bKash",
+  "text62": "Nagad",
+  "text63": "Bank",
+  "text64": "Cash",
+  "text65": "Kalikagoj Press",
+  "link33": {
+    "text": "Products",
+    "href": "/#products",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link34": {
+    "text": "Quote",
+    "href": "/quote",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link35": {
+    "text": "Work",
+    "href": "/#work",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link36": {
+    "text": "Papers",
+    "href": "/#papers",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link37": {
+    "text": "Process",
+    "href": "/#process",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link38": {
+    "text": "Contact",
+    "href": "#contact",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link39": {
+    "text": "Get a quote",
+    "href": "/quote",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "link40": {
+    "text": "WhatsApp",
+    "href": "https://wa.me/",
+    "target": null,
+    "rel": null,
+    "title": null
+  },
+  "text66": "Saved quotes",
+  "text67": "Have a file ready to print?"
+}

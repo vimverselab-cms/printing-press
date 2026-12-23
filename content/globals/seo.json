@@ -1,0 +1,10 @@
+{
+  "siteName": "Kalikagoj Press",
+  "titleTemplate": "%s · Kalikagoj Press",
+  "defaultImage": "/og-default.png",
+  "defaultImageAlt": "Kalikagoj Press",
+  "locale": "en_US",
+  "twitterSite": null,
+  "head": [],
+  "schema": null
+}
